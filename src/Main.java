@@ -1,3 +1,6 @@
-void main() {
-    IO.println("Hello Wold..");
+public class Main {
+    public static void main( String[] args) {
+        System.out.println("Hello World");
+    }
+
 }
